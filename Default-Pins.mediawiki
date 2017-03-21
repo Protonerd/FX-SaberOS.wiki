@@ -1,3 +1,5 @@
+FX-SaberOS is designed to be used with ATmega328 based boards such as the Arduino Nano and [[DIYino]].  It is possible to use other chips, but you may need to configure your sketch appropriately.  All pins can be configured in [[Config.h]].
+
 *Default FX-SaberOS Pins
 *[[Default-Pins#DIYino|DIYino Hardware Reserved Pins]]
 {| class="wikitable"
