@@ -1,5 +1,5 @@
 {| class="wikitable"
-! colspan="10" | Default Pin Usage for FX-Saber OS 
+! colspan="7" | Default Pin Usage for FX-Saber OS 
 |-
 ! rowspan="2" | Pin# !! colspan="2" | Arduino Function !! rowspan="2" | All Configurations !! colspan="3" | Blade Type
 |-
