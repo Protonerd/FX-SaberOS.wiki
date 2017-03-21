@@ -1,0 +1,13 @@
+Welcome to the FX-SaberOS wiki!
+
+# [[Introduction]]
+# [[Getting Started]]
+## [[Default Pins]]
+## [[Wiring]]
+## [[Config.h|Configuration]]
+## [[Blade Type]]
+### [[RGB LED]]
+### [[Pixel Blade]]
+### [[String Blade]]
+## [[Sound]]
+### [[Soundfont.h]]
