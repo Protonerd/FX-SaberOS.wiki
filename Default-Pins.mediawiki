@@ -1,0 +1,49 @@
+{| rowspan="2"
+| Arduino Pin# | coslpan="2" | Special Function | All Configurations | colspan="3" | DIYino Hardware Reserved | colspan="3" | Blade Type |
+|-
+|  | LSOS | Other | Arduino Homebrew | Prime v1 | Prime 1.5 | Stardust | PIXEL | STRING | STAR/RGB
+|-
+| 0 | RX |  | RX |  |  |  |  |  | 
+|-
+| 1 | TX |  | TX |  |  |  |  |  | 
+|-
+| 2 | INT0 |  |  |  |  |  |  |  | 
+|-
+| 3 | PWM | INT1 |  | LS1 | LS1 | LS1 | LS1 | LEDSTRING1 | LED_RED
+|-
+| 4 |  |  | LOCKUP_BUTTON |  |  | B2 |  |  | 
+|-
+| 5 | PWM |  |  | LS2 | LS2 | LS2 | LS2 | LEDSTRING2 | LED_BLUE
+|-
+| 6 | PWM |  |  | LS3 | LS3 | LS3 | LS3 | LEDSTRING3 | LED_GREEN
+|-
+| 7 |  |  | DFplayer TX | DF TX | DF TX | DF TX |  |  | 
+|-
+| 8 |  |  | DFplayer RX | DF RX | DF RX | DF RX |  |  | 
+|-
+| 9 | PWM |  |  | LS4 | LS4 |  | LS4 | LEDSTRING4 | 
+|-
+| 10 | PWM | SS |  | LS5 | LS5 |  | LS5 | LEDSTRING5 | 
+|-
+| 11 | PWM | MOSI |  | LS6 | LS6 |  | LS6 | LEDSTRING6 | 
+|-
+| 12 |  | MISO | MAIN_BUTTON |  |  | B1 |  |  | 
+|-
+| 13 |  | SCK |  |  |  |  | DATA_PIN | FOCSTRING | 
+|-
+| A0/14 |  | analog | ACCENT_LED |  |  |  |  |  | 
+|-
+| A1/15 |  | analog |  |  |  | MP3_PSWITCH |  |  | 
+|-
+| A2/16 |  | analog |  |  |  | FTDI_PSWITCH |  |  | 
+|-
+| A3/17 | analog |  | BAT_READ |  |  |  |  |  | 
+|-
+| A4/18 | SDA | analog | MPU SDA |  |  |  |  |  | 
+|-
+| A5/19 | SCL | analog | MPU SCL |  |  |  |  |  | 
+|-
+| A6/20 | analog | input only | SPK1 (for flicker) |  | SPK1 | SPK1 |  |  | 
+|-
+| A7/21 | analog |  | SPK2 (for flicker) |  | SPK2 | SPK2 |  |  | 
+|}
