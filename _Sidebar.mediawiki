@@ -8,4 +8,5 @@
 ### [[Pixel Blade]]
 ### [[String Blade]]
 ## [[Sound]]
+### [[Preparing Sounds]]
 ### [[Soundfont.h]]
