@@ -51,8 +51,9 @@
 |-
 | A7/21 || analog || SPK2 (for flicker) ||&nbsp;||&nbsp;|| 
 |}
+=DIYino=
 {|
-! colspan="4" | <div id="DIYino">DIYino Hardware Reserved</div> 
+! colspan="4" | DIYino Hardware Reserved
 |-
 ! Pin # !! Prime v1 !! Prime 1.5 !! Stardust
 |-
