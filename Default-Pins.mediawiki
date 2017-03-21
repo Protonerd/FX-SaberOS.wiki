@@ -1,5 +1,5 @@
 *Default FX-SaberOS Pins
-*[[#DIYino|DIYino Hardware Reserved Pins]]
+*[[Default-Pins#DIYino|DIYino Hardware Reserved Pins]]
 {| class="wikitable"
 ! colspan="7" | Default Pin Usage for FX-Saber OS 
 |-
