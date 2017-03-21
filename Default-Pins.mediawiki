@@ -49,54 +49,52 @@
 |-
 | A7/21 || analog || SPK2 (for flicker) ||&nbsp;||&nbsp;|| 
 |}
-{| class="wikitable"
-! colspan="10" | Default Pin Usage for FX-Saber OS 
+{|
+! colspan="4" | DIYino Hardware Reserved  
 |-
-! rowspan="2" | Pin# !! colspan="2" | Arduino Function !! rowspan="2" | All Configurations !! colspan="3" | DIYino Hardware Reserved !! colspan="3" | Blade Type
+! Pin # !! Prime v1 !! Prime 1.5 !! Stardust
 |-
-! FXSOS !! Other !! Prime v1 !! Prime 1.5 !! Stardust !! PIXEL !! STRING !! STAR/RGB
+| 0 ||&nbsp;||&nbsp;|| 
 |-
-| 0 || RX ||&nbsp;|| RX ||&nbsp;||&nbsp;||&nbsp;||&nbsp;||&nbsp;|| 
+| 1 ||&nbsp;||&nbsp;|| 
 |-
-| 1 || TX ||&nbsp;|| TX ||&nbsp;||&nbsp;||&nbsp;||&nbsp;||&nbsp;|| 
+| 2 ||&nbsp;||&nbsp;|| 
 |-
-| 2 || INT0 ||&nbsp;||&nbsp;||&nbsp;||&nbsp;||&nbsp;||&nbsp;||&nbsp;|| 
+| 3 || LS1 || LS1 || 
 |-
-| 3 || PWM || INT1 ||&nbsp;|| LS1 || LS1 || &nbsp; || LS1 || LEDSTRING1 || LED_RED
+| 4 ||&nbsp;||&nbsp;|| B2
 |-
-| 4 ||&nbsp;||&nbsp;|| LOCKUP_BUTTON ||&nbsp;||&nbsp;|| B2 ||&nbsp;||&nbsp;|| 
+| 5 || LS2 || LS2 || LS1
 |-
-| 5 || PWM ||&nbsp;||&nbsp;|| LS2 || LS2 || LS1 || LS2 || LEDSTRING2 || LED_BLUE
+| 6 || LS3 || LS3 || LS2
 |-
-| 6 || PWM ||&nbsp;||&nbsp;|| LS3 || LS3 || LS2 || LS3 || LEDSTRING3 || LED_GREEN
+| 7 || DF TX || DF TX || DF TX
 |-
-| 7 ||&nbsp;||&nbsp;|| DFplayer TX || DF TX || DF TX || DF TX ||&nbsp;||&nbsp;|| 
+| 8 || DF RX || DF RX || DF RX
 |-
-| 8 ||&nbsp;||&nbsp;|| DFplayer RX || DF RX || DF RX || DF RX ||&nbsp;||&nbsp;|| 
+| 9 || LS4 || LS4 || LS3
 |-
-| 9 || PWM ||&nbsp;||&nbsp;|| LS4 || LS4 || LS3 || LS4 || LEDSTRING4 || 
+| 10 || LS5 || LS5 || 
 |-
-| 10 || PWM || SS ||&nbsp;|| LS5 || LS5 ||&nbsp;|| LS5 || LEDSTRING5 || 
+| 11 || LS6 || LS6 || 
 |-
-| 11 || PWM || MOSI ||&nbsp;|| LS6 || LS6 ||&nbsp;|| LS6 || LEDSTRING6 || 
+| 12 ||&nbsp;||&nbsp;|| B1
 |-
-| 12 ||&nbsp;|| MISO || MAIN_BUTTON ||&nbsp;||&nbsp;|| B1 ||&nbsp;||&nbsp;|| 
+| 13 ||&nbsp;||&nbsp;|| 
 |-
-| 13 ||&nbsp;|| SCK ||&nbsp;||&nbsp;||&nbsp;||&nbsp;|| DATA_PIN || FOCSTRING || 
+| A0/14 ||&nbsp;||&nbsp;|| 
 |-
-| A0/14 ||&nbsp;|| analog || ACCENT_LED ||&nbsp;||&nbsp;||&nbsp;||&nbsp;||&nbsp;|| 
+| A1/15 ||&nbsp;||&nbsp;|| MP3_PSWITCH
 |-
-| A1/15 ||&nbsp;|| analog ||&nbsp;||&nbsp;||&nbsp;|| MP3_PSWITCH ||&nbsp;||&nbsp;|| 
+| A2/16 ||&nbsp;||&nbsp;|| FTDI_PSWITCH
 |-
-| A2/16 ||&nbsp;|| analog ||&nbsp;||&nbsp;||&nbsp;|| FTDI_PSWITCH ||&nbsp;||&nbsp;|| 
+| A3/17 ||&nbsp;||&nbsp;|| 
 |-
-| A3/17 || analog ||&nbsp;|| BATTERY_READ ||&nbsp;||&nbsp;||&nbsp;||&nbsp;||&nbsp;|| 
+| A4/18 ||&nbsp;||&nbsp;|| 
 |-
-| A4/18 || SDA || analog || MPU SDA ||&nbsp;||&nbsp;||&nbsp;||&nbsp;||&nbsp;|| 
+| A5/19 ||&nbsp;||&nbsp;|| 
 |-
-| A5/19 || SCL || analog || MPU SCL ||&nbsp;||&nbsp;||&nbsp;||&nbsp;||&nbsp;|| 
+| A6/20 ||&nbsp;|| SPK1 || SPK1
 |-
-| A6/20 || analog || rowspan="2" | input only || SPK1 (for flicker) ||&nbsp;|| SPK1 || SPK1 ||&nbsp;||&nbsp;|| 
-|-
-| A7/21 || analog || SPK2 (for flicker) ||&nbsp;|| SPK2 || SPK2 ||&nbsp;||&nbsp;|| 
+| A7/21 ||&nbsp;|| SPK2 || SPK2
 |}
