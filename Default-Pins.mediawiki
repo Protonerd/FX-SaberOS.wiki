@@ -1,3 +1,5 @@
+*Default FX-SaberOS Pins
+*[[#DIYino|DIYino Hardware Reserved Pins]]
 {| class="wikitable"
 ! colspan="7" | Default Pin Usage for FX-Saber OS 
 |-
@@ -50,7 +52,7 @@
 | A7/21 || analog || SPK2 (for flicker) ||&nbsp;||&nbsp;|| 
 |}
 {|
-! colspan="4" | DIYino Hardware Reserved  
+! colspan="4" | <div id="DIYino">DIYino Hardware Reserved</div> 
 |-
 ! Pin # !! Prime v1 !! Prime 1.5 !! Stardust
 |-
