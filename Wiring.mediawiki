@@ -1,0 +1,8 @@
+*[[Wiring#Homebrew|Homebrew wiring]]
+*[[Wiring#DIYino|DIYino wiring]]
+
+=Homebrew=
+The diagram below shows how an Arduino can be wired to create each type of blade with the default settings.  In reality you would most likely wire only one type of blade. Actual resistor values for the RGB LED should be calculated based on the LED being used.
+[[http://jbkuma.com/workshoppe/wp-content/uploads/2017/03/homebrew-wiring-1.png]]
+
+=DIYino=
