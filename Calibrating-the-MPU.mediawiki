@@ -1,0 +1,11 @@
+You can find the MPU calibration tool in [https://github.com/Protonerd/FX-SaberOS/blob/master/tools/MPU6050_calibration.ino /tools/MPU6050_calibration.ino]
+
+To use the calibration tool:
+*simply download the tool
+*upload to your DIYino or Aruduino compatible board through the Arduino IDE with the Serial Monitor open
+*Ensure that your DIYino or MPU6050 is level to the ground in the position it will be in your saber
+*press any key to execute the script
+** make sure the board is stable and do not touch the board while the board is being calibrated
+*once the calibration is complete, press "y" to automatically write the calibration values to your board
+
+Once the calibration is complete you can re-load FX-SaberOS on to your board.
