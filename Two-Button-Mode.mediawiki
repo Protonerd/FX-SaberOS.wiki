@@ -1,0 +1,37 @@
+*Single Click - momentary press of button
+*Double Click - a press followed by a release then a second press
+*Long Press - press and hold button
+
+=Idle Mode=
+*Main Button
+**Single Click - Ignite Blade
+*Aux Button
+**Long Press - Config Menu
+**Double Click - Jukebox
+
+=Active Blade=
+*Main Button
+**Single Click - Activate Lockup on Clash
+**Long Press - Extinguish Blade
+*Aux Button
+**Single Click - Blaster Block
+**Double Click - Blaster Block on Swing
+**Long Press - Lockup
+
+=Config Menu=
+==General use==
+*Main Button
+**Single Click - increment setting
+**Long Press - next menu
+*Aux Button
+**Single Click - previous setting
+**Long Press - exit config mode
+
+==Gravity Color==
+*Main Button
+**Long Click - next setting
+*Aux Button
+**Single Click - full/zero color level (depends on tip color)
+**Long Click - gradually increase/decrease color level (depends on tip color)
+
+=Jukebox Mode=
