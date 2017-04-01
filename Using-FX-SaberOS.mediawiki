@@ -1,0 +1,9 @@
+There are two methods of controlling the saber, each has it's advantages and disadvantages:
+* Two button mode
+** Allows more commands to be made by buttons
+** simpler menu navigation
+** requires two buttons to be installed instead
+* One button mode
+** Only requires one button!
+** click combinations can be more complicated and less intuitive
+** fewer commands available 
