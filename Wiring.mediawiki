@@ -1,8 +1,3 @@
-*[[Wiring#DIYino|DIYino wiring]]
-*[[Wiring#Homebrew|Homebrew wiring]]
-
-The diagram below shows how a DIYino or Arduino Nano can be wired to create each type of blade with the default settings.  
-
 =DIYino=
 [[http://jbkuma.com/workshoppe/wp-content/uploads/2017/03/DIYinoPrime_bb.png]]
 ==DIYino Pixel Blade==
