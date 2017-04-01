@@ -1,6 +1,5 @@
-No matter what type of blade or electronics you decide to use in your hilt, you will need some basic components:
-
 =Common Components=
+No matter what type of blade or electronics you decide to use in your hilt, you will need some basic components:
 *Hilt -  The prop itself.  If you aren't sure what a hilt is, you are probably in the wrong place!
 *Power Source - most common power source is a 18650 type battery
 ** an in-hilt recharge port is strongly recommended
