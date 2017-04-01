@@ -1,6 +1,8 @@
 *Single Click - momentary press of button
 *Double Click - a press followed by a release then a second press
 *Long Press - press and hold button
+=Quick Mute=
+Press and hold the ignition button while powering up the hilt to execute the Quick Mute function.  The default action is to mute the hilt until it is next powered up. The volume can also be adjusted in the config menu.
 
 =Idle Mode=
 *Main Button
