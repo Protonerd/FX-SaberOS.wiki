@@ -12,7 +12,7 @@ FX-SaberOS features:
 *multiple soundfonts
 
 =Contributors=
-Andras Kun (protonerd) - Creator of the DIYino
-Jacob Martin (jakeS0ft) - Creator of Universal Saber Library
-Jason Brinkerhoff (jbkuma) - proprietor Mad Science Workshoppe
-Sebastien Capou (neskweek) (inactive) - originator of LSOS on which FXSOS is currently based
+*Andras Kun (protonerd) - Creator of the DIYino
+*Jacob Martin (jakeS0ft) - Creator of Universal Saber Library
+*Jason Brinkerhoff (jbkuma) - proprietor Mad Science Workshoppe
+*Sebastien Capou (neskweek) (inactive) - originator of LSOS on which FXSOS is currently based
