@@ -5,12 +5,18 @@ The diagram below shows how a DIYino or Arduino Nano can be wired to create each
 
 =DIYino=
 [[http://jbkuma.com/workshoppe/wp-content/uploads/2017/03/DIYinoPrime_bb.png]]
+==DIYino Pixel Blade==
 [[http://jbkuma.com/workshoppe/wp-content/uploads/2017/03/DIYinoPrime_pixel.png]]
+==DIYino Star LED==
 [[http://jbkuma.com/workshoppe/wp-content/uploads/2017/03/DIYinoPrime_star.png]]
+==DIYino String Blade==
 [[http://jbkuma.com/workshoppe/wp-content/uploads/2017/03/DIYinoPrime_string.png]]
 
 =Homebrew=
 [[http://jbkuma.com/workshoppe/wp-content/uploads/2017/03/homebrew-wiring-1.png]]
+==Homebrew Pixel Blade==
 [[http://jbkuma.com/workshoppe/wp-content/uploads/2017/03/homebrew-pixel.png]]
+==Homebrew Star LED==
 [[http://jbkuma.com/workshoppe/wp-content/uploads/2017/03/homebrew-star.png]]
+==Homebrew String Blade==
 [[http://jbkuma.com/workshoppe/wp-content/uploads/2017/03/homebrew-string.png]]
