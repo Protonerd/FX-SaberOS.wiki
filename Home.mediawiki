@@ -21,3 +21,4 @@ Welcome to the FX-SaberOS wiki!
 # [[Using FX-SaberOS]]
 ## [[Two Button Mode]]
 ## [[Single Button Mode]]
+## [[Gravity Color]]
