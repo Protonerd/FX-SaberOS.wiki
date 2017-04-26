@@ -20,3 +20,4 @@
 ## [[Two Button Mode]]
 ## [[Single Button Mode]]
 ## [[Gravity Color]]
+## [[Deep Sleep]]
