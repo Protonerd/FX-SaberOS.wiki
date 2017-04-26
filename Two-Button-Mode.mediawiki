@@ -29,11 +29,19 @@ Press and hold the ignition button while powering up the hilt to execute the Qui
 **Single Click - previous setting
 **Long Press - exit config mode
 
-==Gravity Color==
+==[[Gravity Color]]==
 *Main Button
 **Long Click - next setting
 *Aux Button
 **Single Click - full/zero color level (depends on tip color)
 **Long Click - gradually increase/decrease color level (depends on tip color)
 
+==[[Deep Sleep]]==
+*Main Button
+**Single Click - go to sleep
+**Double Click - go to next menu
+
 =Jukebox Mode=
+*Main Button
+**Single Click - pause song
+**Double Click - return to idle mode
