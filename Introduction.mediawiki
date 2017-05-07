@@ -1,7 +1,7 @@
 =About=
 FX-SaberOS (FXSOS) is a software package designed for custom made props inspired by the lightsabers popularized in the Star Wars franchise.  It designed to be used with Arduino compatible boards, specifically for ATmega328 based boards although it can adapted for other chips.  The most popular boards for use with FX-SaberOS are the DIYino, a prop board made specifically for building props and designed to be used with FX-SaberOS, and the Arduino Nano. 
 
-=Features=
+=[[Features]]=
 FX-SaberOS features:
 *single or two button operation
 *Support for RGB LED, String Blades, and Pixel Blades
@@ -10,6 +10,7 @@ FX-SaberOS features:
 *configurable ignition and extinguish timing
 *Vocal and visual configuration menu
 *multiple soundfonts
+see [[Features]] section for full list!
 
 =Contributors=
 *Andras Kun (protonerd) - Creator of the [https://github.com/Protonerd/DIYino DIYino]
