@@ -1,6 +1,18 @@
 The feature list for FX-SaberOS is ever growing!
 
 Here are some of the highlights:
+
+* timed ignition and retraction
+* clash effect
+* flicker effects
+** based on font sound or random
+* blaster block effect
+** Blaster Block on Move mode - effect activated on swing!
+* lockup effect
+** Lockup on Clash
+*** activates lockup on clash
+*** automatically deactivates lockup on swing!!
+
 * single or two button operation
 ** pixel accent
 *** matches blade color in idle and ignited modes
@@ -8,6 +20,7 @@ Here are some of the highlights:
 *** Blaster Block on Move mode indicator (flashes blaster color)
 ** LED accent
 *** flashes to indicate Lockup on Clash and Blaster Block on Move
+
 * audio and visual configuration system
 ** battery level
 ** font selection
@@ -15,9 +28,12 @@ Here are some of the highlights:
 ** volume
 ** sleep mode
 ** plus more to come!
+
 * Quick Mute - hold the ignition button while powering up the saber to mute
+
 * jukebox mode - load your SD card with your favorite Star Wars themes!
 ** each blade style features a light show to go with it
+
 * supports all current blade types: pixel blades, RGB LED and string blades!
 ** Fully animated pixel blades
 *** blade effects
