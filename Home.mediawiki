@@ -1,6 +1,7 @@
 Welcome to the FX-SaberOS wiki!
 
 # [[Introduction]]
+# [[Features]]
 # [[Getting Started]]
 ## [[Default Pins]]
 ## [[Components]]
