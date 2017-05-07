@@ -1,0 +1,48 @@
+The feature list for FX-SaberOS is ever growing!
+
+Here are some of the highlights:
+* single or two button operation
+* audio and visual configuration system
+** battery level
+** font selection
+** color configuration
+** volume
+** sleep mode
+** plus more to come!
+* jukebox mode - load your SD card with your favorite Star Wars themes!
+** each blade style features a light show to go with it
+* supports all current blade types: pixel blades, RGB LED and string blades!
+** Fully animated pixel blades
+*** blade effects
+**** timed ignition and retraction
+**** flicker
+**** blaster block
+**** clash effect
+**** lockup shimmer
+*** menu effects
+**** graphic battery level
+**** graphic volume level
+**** programmable blade, clash, and blaster block
+***** visualize the colors side by side!
+**** blade color for font selection
+** Animated string blades
+*** blade effects
+**** timed ignition and retraction
+**** flicker
+**** blaster block flash 
+**** clash flash effect
+*** menu effects
+**** graphic battery level
+**** graphic volume level
+** RGB LED
+*** blade effects
+**** timed ignition and retraction
+**** flicker
+**** blaster block color
+**** clash color effect
+**** lockup shimmer
+*** menu effects
+**** color changing battery level
+**** color volume level
+**** programmable blade, clash, and blaster block combination
+**** blade color for font selection
