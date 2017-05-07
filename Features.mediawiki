@@ -1,6 +1,8 @@
-The feature list for FX-SaberOS is ever growing!
+Since FX-SaberOS is open source and community supported, the feature list is ever growing!
 
-Here are some of the highlights:
+Highlights include:
+* open source with a supporting wiki and active user community
+* supports the DIYino as well as the common ATmega328 microprocessor (and others with some minor configuration tweaks)
 
 * timed ignition and retraction
 * clash effect
