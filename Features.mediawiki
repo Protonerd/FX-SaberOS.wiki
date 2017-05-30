@@ -40,10 +40,11 @@ Highlights include:
 ** Fully animated pixel blades
 *** blade effects
 **** timed ignition and retraction
-**** flicker
+**** selectable flicker effect
+***** sound based, algorithm, and flame effect!
 **** blaster block
 **** clash effect
-**** lockup shimmer
+**** lockup shimmer (selectable)
 *** menu effects
 **** graphic battery level
 **** graphic volume level
