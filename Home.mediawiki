@@ -24,3 +24,4 @@ Welcome to the FX-SaberOS wiki!
 ## [[Single Button Mode]]
 ## [[Gravity Color]]
 ## [[Deep Sleep]]
+# [[Resources]]
