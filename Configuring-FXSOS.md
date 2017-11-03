@@ -3,6 +3,7 @@ Prior to upload code to your Arduino compatible board (DIYino, home brew, etc.) 
 # Saber hardware config
 Goto the tab Config_HW.h.
 1. First you need to specify which kind of board you are using.
+
 `#define DIYINO_PRIME`
 `//#define DIYINO_STARDUST`
 
