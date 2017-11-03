@@ -15,5 +15,12 @@ Comment out with `//` the option you do not need.
 ` or a setup using two buttons (aka 2-buttons)
 `//#define SINGLEBUTTON
 `
+3. Next step is to specify what kind of blade you are using in your saber prop:
+`#define LEDSTRINGS
+` or 
+#define STAR_LED
+` or
+#define PIXELBLADE`
+(comment out those options not needed, leave only one!)
 
 # Saber software config
