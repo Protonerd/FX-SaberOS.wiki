@@ -8,9 +8,12 @@ Goto the tab Config_HW.h.
 ` or
 `#define DIYINO_STARDUST
 `
+Comment out with `//` the option you do not need.
 
 2. Define how many buttons you have. Currently two setups are supported, a single button setup
 `#define SINGLEBUTTON
-` 
+` or a setup using two buttons (aka 2-buttons)
+`//#define SINGLEBUTTON
+`
 
 # Saber software config
