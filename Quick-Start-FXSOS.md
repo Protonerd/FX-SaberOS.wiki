@@ -7,21 +7,21 @@ Goto the tab Config_HW.h.
 
 **`#define DIYINO_PRIME
 `** or
-`#define DIYINO_STARDUST
-`
+**`#define DIYINO_STARDUST
+`**
 Comment out with `//` the option you do not need.
 
 2. Define how many buttons you have. Currently two setups are supported, a single button setup
-`#define SINGLEBUTTON
-` or a setup using two buttons (aka 2-buttons)
-`//#define SINGLEBUTTON
-`
+**`#define SINGLEBUTTON
+`** or a setup using two buttons (aka 2-buttons)
+**`//#define SINGLEBUTTON
+`**
 3. Next step is to specify what kind of blade you are using in your saber prop:
-`#define LEDSTRINGS
-` or 
-#define STAR_LED
-` or
-#define PIXELBLADE`
+**`#define LEDSTRINGS
+`** or 
+**`#define STAR_LED
+`** or
+**`#define PIXELBLADE`
 (comment out those options not needed, leave only one!)
 
 4. In case you are using neopixel blade, define the number of pixels in your blade:
