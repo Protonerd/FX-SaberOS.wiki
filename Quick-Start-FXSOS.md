@@ -11,9 +11,9 @@ Goto the tab Config_HW.h.
 `**
 Comment out with `//` the option you do not need.
 
-2. Define how many buttons you have. Currently two setups are supported, a single button setup
+2. Define how many buttons you have. Currently two setups are supported, a single button setup with
 **`#define SINGLEBUTTON
-`** or a setup using two buttons (aka 2-buttons)
+`** or a setup using two buttons (aka 2-buttons) by commenting out the line like this
 **`//#define SINGLEBUTTON
 `**
 3. Next step is to specify what kind of blade you are using in your saber prop:
