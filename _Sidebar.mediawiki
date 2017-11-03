@@ -1,6 +1,7 @@
 # [[Introduction]]
 # [[Features]]
 # [[Getting Started]]
+## [[Configuring FXSOS]]
 ## [[Default Pins]]
 ## [[Components]]
 ## [[Wiring]]
