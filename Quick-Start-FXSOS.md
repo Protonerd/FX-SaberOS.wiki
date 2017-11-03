@@ -21,7 +21,8 @@ Comment out with `//` the option you do not need.
 `** or 
 **`#define STAR_LED
 `** or
-**`#define PIXELBLADE`
+**`#define PIXELBLADE
+`**
 (comment out those options not needed, leave only one!)
 
 4. In case you are using neopixel blade, define the number of pixels in your blade:
