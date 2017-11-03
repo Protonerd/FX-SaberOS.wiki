@@ -23,4 +23,9 @@ Comment out with `//` the option you do not need.
 #define PIXELBLADE`
 (comment out those options not needed, leave only one!)
 
+4. In case you are using neopixel blade, define the number of pixels in your blade:
+`#define NUMPIXELS 60  // can go up to 120, could lead to memory overflow if further increased, causing instability`
+
 # Saber software config
+
+After you have finished setting your hardware defaults, go to Config_SW.h 
