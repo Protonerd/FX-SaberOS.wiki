@@ -26,6 +26,7 @@ Comment out with `//` the option you do not need.
 (comment out those options not needed, leave only one!)
 
 4. In case you are using neopixel blade, define the number of pixels in your blade:
+
 **`#define NUMPIXELS 60`**
 
 That's all folks! If you want to see how to tweak more advanced features, read on!
