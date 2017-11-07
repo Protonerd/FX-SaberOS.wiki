@@ -1,5 +1,5 @@
 FX-SaberOS offers you the possibility to personalize the config menu according to your preferences. You can define:
-- which config menu items you would like to see
+- which config menu items you would like to have in your saber
 - in which order the config menu items shall come
 
 Customizing the config menu is easy, just follow the steps below:
