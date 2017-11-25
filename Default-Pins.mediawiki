@@ -105,4 +105,5 @@ FX-SaberOS is designed to be used with ATmega328 based boards such as the Arduin
 | A7/21 ||&nbsp;|| SPK2 || SPK2
 |}
 ''italics = default for FX-SaberOS''
+
 https://github.com/Protonerd/DIYino
