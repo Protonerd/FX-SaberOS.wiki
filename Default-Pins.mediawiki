@@ -60,15 +60,15 @@ FX-SaberOS is designed to be used with ATmega328 based boards such as the Arduin
 |-
 ! Pin # !! Prime v1 !! Prime 1.5 !! Stardust
 |-
-| 0 ||&nbsp;||&nbsp;|| N/A
+| 0 ||&nbsp;||&nbsp;|| -
 |-
-| 1 ||&nbsp;||&nbsp;|| N/A 
+| 1 ||&nbsp;||&nbsp;|| - 
 |-
-| 2 ||&nbsp;||&nbsp;||  N/A
+| 2 ||&nbsp;||&nbsp;||  -
 |-
-| 3 || LS1 || LS1 ||  N/A
+| 3 || LS1 || LS1 ||  -
 |-
-| 4 ||&nbsp;||&nbsp;||  N/A
+| 4 ||&nbsp;||&nbsp;||  -
 |-
 | 5 || LS2 || LS2 || LS1
 |-
@@ -80,7 +80,7 @@ FX-SaberOS is designed to be used with ATmega328 based boards such as the Arduin
 |-
 | 9 || LS4 || LS4 || LS3
 |-
-| 10 || LS5 || LS5 ||  N/A
+| 10 || LS5 || LS5 ||  -
 |-
 | 11 || LS6 || LS6 || ''Aux Switch''
 |-
@@ -94,16 +94,16 @@ FX-SaberOS is designed to be used with ATmega328 based boards such as the Arduin
 |-
 | A2/16 ||&nbsp;||&nbsp;|| FTDI_PSWITCH
 |-
-| A3/17 ||&nbsp;||&nbsp;||  N/A
+| A3/17 ||&nbsp;||&nbsp;||  -
 |-
-| A4/18 ||&nbsp;||&nbsp;||  N/A
+| A4/18 ||&nbsp;||&nbsp;||  -
 |-
-| A5/19 ||&nbsp;||&nbsp;||  N/A
+| A5/19 ||&nbsp;||&nbsp;||  -
 |-
 | A6/20 ||&nbsp;|| SPK1 || SPK1
 |-
 | A7/21 ||&nbsp;|| SPK2 || SPK2
 |}
-''italics = default for FX-SaberOS''
+''italics = default pins for FX-SaberOS''
 
 https://github.com/Protonerd/DIYino
