@@ -8,7 +8,9 @@
 [[https://github.com/Protonerd/FX-SaberOS/blob/master/README/DIYinoPrime_string.png]]
 
 =Homebrew=
-[[http://jbkuma.com/workshoppe/wp-content/uploads/2017/03/homebrew-wiring-1.png]]
+PDF: [https://github.com/Protonerd/FX-SaberOS/blob/master/README/HomebrewDiagrams.pdf]
+
+[[https://github.com/Protonerd/FX-SaberOS/blob/master/README/homebrew-wiring.png]]
 ==Homebrew Pixel Blade==
 [[https://github.com/Protonerd/FX-SaberOS/blob/master/README/homebrew-pixel.png]]
 ==Homebrew Star LED==
