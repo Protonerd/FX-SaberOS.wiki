@@ -13,7 +13,7 @@ FX-SaberOS is designed to be used with ATmega328 based boards such as the Arduin
 |-
 | 1 || TX ||&nbsp;|| TX ||&nbsp;||&nbsp;|| 
 |-
-| 2 || INT0 ||&nbsp;||&nbsp;||&nbsp;||&nbsp;|| 
+| 2 || INT0 ||&nbsp;||Clash Interupt||&nbsp;||&nbsp;|| 
 |-
 | 3 || PWM || INT1 ||&nbsp;|| LS1 || LEDSTRING1 || LED_RED
 |-
