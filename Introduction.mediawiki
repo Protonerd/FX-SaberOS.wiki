@@ -13,7 +13,7 @@ FX-SaberOS features:
 see [[Features]] section for full list!
 
 =Contributors=
-*Andras Kun (protonerd) - Creator of the [https://github.com/Protonerd/DIYino DIYino]
+*Andras Kun (protonerd) - Creator of the [https://www.protowerkstatt.com DIYino]
 *JakeS0ft - Creator of [https://github.com/JakeS0ft/USaber Universal Saber Library]
 *Jason Brinkerhoff (jbkuma) - proprietor [http://jbkuma.com/workshoppe/ Mad Science Workshoppe]
 *Sebastien Capou (neskweek) (inactive) - originator of LSOS on which FXSOS is currently based
