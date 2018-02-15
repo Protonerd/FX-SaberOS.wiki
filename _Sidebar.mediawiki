@@ -1,6 +1,7 @@
 # [[Introduction]]
 # [[Features]]
 # [[Getting Started]]
+## [[Setting up Arduino]]
 ## [[Quick-Start FXSOS]]
 ## [[Default Pins]]
 ## [[Components]]
