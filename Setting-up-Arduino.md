@@ -51,13 +51,15 @@ And in the next picture you can see where the libraries of the FX-SaberOS softwa
 
 Once the Boards Manager starts, choose Arduino AVR Board, select the version 1.6.17 from the Select Version drop-down menu and click on install.
 
+![](https://github.com/Protonerd/FX-SaberOS/blob/master/README/Arduino_Steps_12.jpg)
+
 **Step 11:** Once installation of the Boards Manager is donw, specify your board by selecting Arduino/Genuino Uno from Tools/Boards (DIYino Stardusts v2 boards are all configured as Arduino/Genuino Uno, as well as newer runs of DIYino Prime boards. Some older Runs from the Prime configured the boards as Arduino Nano, since the original Prime was based on the Nano. Later on it was decided to configure the boards uniformly as Uno to benefit from the additional 1.5k code space)
 
-![](https://github.com/Protonerd/FX-SaberOS/blob/master/README/Arduino_Steps_12.jpg)
+![](https://github.com/Protonerd/FX-SaberOS/blob/master/README/Arduino_Steps_13.jpg)
 
 **Step 12:** Connect the Stardust board to your PC using an USB cable. Once done, a new COM port shall appear under Tools/Port, which corresponds to your board. Select this COM port and start uloading code with the Arrow button.
 
-![](https://github.com/Protonerd/FX-SaberOS/blob/master/README/Arduino_Steps_13.jpg)
+![](https://github.com/Protonerd/FX-SaberOS/blob/master/README/Arduino_Steps_14.jpg)
 
 
 
