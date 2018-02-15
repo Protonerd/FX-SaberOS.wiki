@@ -61,5 +61,5 @@ Once the Boards Manager starts, choose Arduino AVR Board, select the version 1.6
 
 ![](https://github.com/Protonerd/FX-SaberOS/blob/master/README/Arduino_Steps_14.jpg)
 
-
+That's all folks! Now go to [Quick Start FXSOS](https://github.com/Protonerd/FX-SaberOS/wiki/Quick-Start-FXSOS) to tailor your saber to your own individual preferences.
 
