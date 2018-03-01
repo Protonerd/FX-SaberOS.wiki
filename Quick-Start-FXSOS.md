@@ -3,11 +3,13 @@ Prior to upload code to your Arduino compatible board (DIYino, home brew, etc.) 
 
 # Saber hardware config
 Goto the tab Config_HW.h.
-1. First you need to specify which kind of board you are using. Currently the DIYino Prime V1 and the Stardust V2 are supported. Select Prime is using a home-brew board.
+1. First you need to specify which kind of board you are using. Currently the DIYino Prime V1, the Stardust V2 and the Stardust V3 are supported. Select Prime if using a home-brew board.
 
 **`#define DIYINO_PRIME
 `** or
-**`#define DIYINO_STARDUST
+**`#define DIYINO_STARDUST_V2
+`** or
+**`#define DIYINO_STARDUST_V3
 `**
 Comment out with `//` the option you do not need.
 
