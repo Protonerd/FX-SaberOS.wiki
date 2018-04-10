@@ -9,6 +9,7 @@
 
 =Homebrew=
 PDF: [https://github.com/Protonerd/FX-SaberOS/blob/master/README/HomebrewDiagrams.pdf]
+[[https://github.com/Protonerd/FX-SaberOS/blob/master/README/homebrew-pins.png|300px]]
 
 [[https://github.com/Protonerd/FX-SaberOS/blob/master/README/homebrew-wiring.png]]
 ==Homebrew Pixel Blade==
