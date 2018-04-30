@@ -20,6 +20,10 @@ Highlights include:
 *** matches blade color in idle and ignited modes
 *** Lockup on Clash mode indicator (flashes clash color)
 *** Blaster Block on Move mode indicator (flashes blaster color)
+*** Config Menu:
+**** sound font indicator
+**** gravity color pilot indicator
+**** red to green meter
 ** LED accent
 *** flashes to indicate Lockup on Clash and Blaster Block on Move
 
