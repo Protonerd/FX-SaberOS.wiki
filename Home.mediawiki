@@ -25,3 +25,4 @@ Welcome to the FX-SaberOS wiki!
 ## [[Gravity Color]]
 ## [[Deep Sleep]]
 # [[Resources]]
+# [[Troubleshooting]]
