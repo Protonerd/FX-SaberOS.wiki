@@ -6,6 +6,7 @@
 ## [[Default Pins]]
 ## [[Components]]
 ## [[Wiring]]
+## [[Prepare SD Card]]
 # [[Configuration]]
 ## [[Calibrating the MPU]]
 ## [[Blade Type]]
