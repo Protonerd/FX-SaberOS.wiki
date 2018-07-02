@@ -11,6 +11,8 @@ Welcome to the FX-SaberOS wiki!
 ## [[Prepare SD Card]]
 # [[Configuration]]
 ## [[Calibrating the MPU]]
+## [[Clash Method]]
+## [[Swing Method]]
 ## [[Blade Type]]
 ### [[RGB LED]]
 ### [[Pixel Blade]]
