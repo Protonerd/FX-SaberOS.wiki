@@ -13,11 +13,12 @@ Press and hold the ignition button while powering up the hilt to execute the Qui
 
 =Active Blade=
 *Main Button
-**Single Click - Activate/Deactivate Lockup on Clash
+**Single Click - Activate  Blaster Block on Swing
+**Double Click - Activate Tipmelt on Clash
 **Long Press - Extinguish Blade
 *Aux Button
 **Single Click - Blaster Block
-**Double Click - Start/End Blaster Block on Swing
+**Double Click - Activate  Lockup on Clash
 **Long Press - Lockup
 
 =Config Menu=
