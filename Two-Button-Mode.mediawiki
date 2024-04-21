@@ -7,6 +7,7 @@ Press and hold the ignition button while powering up the hilt to execute the Qui
 =Idle Mode=
 *Main Button
 **Single Click - Ignite Blade
+**Long Press and tap hilt - Soundfont quick select
 *Aux Button
 **Long Press - Config Menu
 **Double Click - Jukebox
